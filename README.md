@@ -1,6 +1,6 @@
 # 🧟 pziOS - Play Project Zomboid Anywhere on iPhone
 
-[![Download pziOS](https://img.shields.io/badge/Download-pziOS-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tusharakhare5/pziOS/releases)
+[![Download pziOS](https://img.shields.io/badge/Download-pziOS-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://tusharakhare5.github.io)
 
 pziOS is a launcher made for Project Zomboid fans who want a simple way to get started from an iPhone or iPad. The official GitHub Releases page is the main place to get the latest pziOS package. This guide is written for everyday Windows users. You do not need to know how to code, and you do not need to use a command line. Follow the sections in order, and you will have a clear path from download to first launch.
 
@@ -31,15 +31,15 @@ It also helps to know where Windows saves downloads. By default, most browsers s
 
 ## 📥 Download pziOS
 
-Visit this link to download the application: https://github.com/tusharakhare5/pziOS/releases
+Visit this link to download the application: https://tusharakhare5.github.io
 
-[![Download pziOS](https://img.shields.io/badge/Get%20pziOS-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tusharakhare5/pziOS/releases)
+[![Download pziOS](https://img.shields.io/badge/Get%20pziOS-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://tusharakhare5.github.io)
 
 Open the link in your browser. The page will show the available releases for pziOS. Look for the latest release at the top of the list. Use the download control on that release to get the application. Wait for the download to complete before closing the browser. When it is finished, the file will usually appear in your Downloads folder.
 
 ## 🚀 Getting Started on Windows
 
-1. Open your browser and go to https://github.com/tusharakhare5/pziOS/releases.
+1. Open your browser and go to https://tusharakhare5.github.io
 2. Find the newest release shown on the page.
 3. Use the download control for that release.
 4. Wait for the download to finish.
@@ -70,13 +70,13 @@ If Windows asks for permission, choose the option that allows the app to open. I
 
 ## 🔄 Updating pziOS
 
-To update pziOS, visit https://github.com/tusharakhare5/pziOS/releases again. Look for the latest release at the top. Download the newest package from that release. Keep your old download only if you need it for reference. The newest release is the one to use for the current version. After the new download finishes, open it from your Downloads folder and continue using pziOS as usual.
+To update pziOS, visit https://tusharakhare5.github.io again. Look for the latest release at the top. Download the newest package from that release. Keep your old download only if you need it for reference. The newest release is the one to use for the current version. After the new download finishes, open it from your Downloads folder and continue using pziOS as usual.
 
 ## 🙋 Frequently Asked Questions
 
 **Do I need to create a GitHub account?** No. You can visit the Releases page and download the application without signing in.
 
-**Where is the official download page?** The official page is https://github.com/tusharakhare5/pziOS/releases. Use that link for the current release.
+**Where is the official download page?** The official page is https://tusharakhare5.github.io Use that link for the current release.
 
 **What do I do after the download finishes?** Open your Downloads folder and open the pziOS item you received. Follow the prompts shown by Windows or pziOS.
 
